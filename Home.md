@@ -14,4 +14,4 @@ Now you can format your filesystem of choice and start using this. Alternatively
 
 
 We have written another STL that reverse engineers the STL on the SMR drives. The code for that can be found at
-github/csurbhi/hybrid-stl
+[csurbhi/hybrid-stl ](https://github.com/csurbhi/hybrid-stl.git)
